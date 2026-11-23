@@ -18,24 +18,32 @@ If you **do not** have [Chrome](https://www.google.com/chrome/) installed, insta
 
 # Running the notebook
 
-For the next steps, use the ```bash``` option of VS Code (as shown below). You can select it on the right side of VS Code's terminal. If conda does not work, try ```powershell```.  
+For the next steps, you will need a terminal. In VS Code, you can find one in the menu:
+
+1. Look at the very top of the VS Code window.
+2. Click on "Terminal".
+3. Click on "New Terminal". You will see something similar to what is shown below:
 
 ![bash](figures/bash.png)
 
-Clone this repository in your VS Code's terminal. 
+Use the ```bash``` option of VS Code (as shown above in red).   
+
+Clone this repository in your VS Code's terminal and enter the directory. 
 
 ```
 git clone https://github.com/IT-U-Teaching/Advanced-data-science_Dimensionality-reduction
 cd Advanced-data-science_Dimensionality-reduction
 ```
 
-Create the environment in your computer based on the yaml file we created previously and install the required software (this step is **only required once**):
+Next, create the environment for the practical exercise in your computer using conda and a yaml file we created previously for you. With this, you will be able to install all required software (this step is **only required once**):
 
 ```
 conda env create -f  env_ADS_DR.yaml
 ```
 
-After installation, you can activate the environment and run the Jupyter Notebook on Chrome. Choose Chrome for opening the notebook, do not use the default browser, since it may not have the best compatibility with Jupyter.
+If conda does not work with ```bash```, try running the command above using ```powershell```.   
+
+After the installation above, you can activate the environment and run the Jupyter Notebook on Chrome. We are using Chrome since it has the best compatibility with Jupyter.
 
 ```
 conda activate env_ADS_DR
