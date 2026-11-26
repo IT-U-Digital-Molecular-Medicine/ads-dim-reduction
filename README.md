@@ -31,8 +31,8 @@ Use the ```bash``` option of VS Code (as shown above in red).
 Clone this repository in your VS Code's terminal and enter the directory. 
 
 ```
-git clone https://github.com/IT-U-Teaching/Advanced-data-science_Dimensionality-reduction
-cd Advanced-data-science_Dimensionality-reduction
+git clone https://github.com/IT-U-Digital-Molecular-Medicine/ads-dim-reduction.git
+cd ads-dim-reduction
 ```
 
 Next, create the environment for the practical exercise in your computer using conda and a yaml file we created previously for you. With this, you will be able to install all required software (this step is **only required once**):
